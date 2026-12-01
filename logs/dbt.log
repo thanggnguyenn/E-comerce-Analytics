@@ -1,0 +1,263 @@
+[0m16:19:01.821777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb85579d6a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb854543d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb854543890>]}
+
+
+============================== 16:19:01.854076 | da299649-c8d0-402b-b33b-609efec8426e ==============================
+[0m16:19:01.854076 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:19:01.854618 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/thang/.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'use_colors': 'True', 'log_path': 'logs', 'invocation_command': 'dbt init ecommerce_analytics', 'write_json': 'True', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'target_path': 'None', 'empty': 'None', 'hints_enabled': 'True', 'log_format': 'default', 'printer_width': '80', 'no_print': 'None', 'cache_selected_only': 'False', 'introspect': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'static_parser': 'True'}
+[0m16:19:02.215898 [info ] [MainThread]: Creating dbt configuration folder at /home/thang/.dbt
+[0m16:19:02.246601 [debug] [MainThread]: Starter project path: /media/thang/New Volume/Data Engineer Zoomcamp/DBT/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m16:19:02.274551 [info ] [MainThread]: Setting up your profile.
+[0m16:19:19.951882 [info ] [MainThread]: Profile ecommerce_analytics written to /home/thang/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m16:19:19.959495 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:19:19.960292 [info ] [MainThread]: dbt version: 1.12.0
+[0m16:19:19.960687 [info ] [MainThread]: python version: 3.13.11
+[0m16:19:19.961076 [info ] [MainThread]: python path: /media/thang/New Volume/Data Engineer Zoomcamp/DBT/.venv/bin/python
+[0m16:19:19.961593 [info ] [MainThread]: os info: Linux-5.15.0-187-generic-x86_64-with-glibc2.35
+[0m16:19:20.022850 [info ] [MainThread]: Using profiles dir at /home/thang/.dbt
+[0m16:19:20.023414 [info ] [MainThread]: Using profiles.yml file at /home/thang/.dbt/profiles.yml
+[0m16:19:20.023766 [info ] [MainThread]: Using dbt_project.yml file at /media/thang/New Volume/Data Engineer Zoomcamp/DBT/ecommerce_analytics/dbt_project.yml
+[0m16:19:20.026382 [info ] [MainThread]: adapter type: duckdb
+[0m16:19:20.026740 [info ] [MainThread]: adapter version: 1.11.0
+[0m16:19:20.151610 [info ] [MainThread]: Configuration:
+[0m16:19:20.152582 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:19:20.153319 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:19:20.153966 [info ] [MainThread]: Required dependencies:
+[0m16:19:20.154363 [debug] [MainThread]: Executing "git --help"
+[0m16:19:20.157492 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:19:20.159581 [debug] [MainThread]: STDERR: "b''"
+[0m16:19:20.161095 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:19:20.162018 [info ] [MainThread]: Connection:
+[0m16:19:20.162567 [info ] [MainThread]:   database: dev
+[0m16:19:20.163097 [info ] [MainThread]:   schema: main
+[0m16:19:20.163645 [info ] [MainThread]:   path: dev.duckdb
+[0m16:19:20.163968 [info ] [MainThread]:   config_options: None
+[0m16:19:20.164365 [info ] [MainThread]:   extensions: None
+[0m16:19:20.164729 [info ] [MainThread]:   settings: {}
+[0m16:19:20.165275 [info ] [MainThread]:   external_root: .
+[0m16:19:20.165821 [info ] [MainThread]:   use_credential_provider: None
+[0m16:19:20.166298 [info ] [MainThread]:   attach: None
+[0m16:19:20.166835 [info ] [MainThread]:   filesystems: None
+[0m16:19:20.167278 [info ] [MainThread]:   remote: None
+[0m16:19:20.167708 [info ] [MainThread]:   plugins: None
+[0m16:19:20.168129 [info ] [MainThread]:   disable_transactions: False
+[0m16:19:20.169010 [info ] [MainThread]: Registered adapter: duckdb=1.11.0
+[0m16:19:20.723948 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m16:19:20.842795 [debug] [MainThread]: Using duckdb connection "debug"
+[0m16:19:20.843176 [debug] [MainThread]: On debug: select 1 as id
+[0m16:19:20.843494 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:19:23.778416 [debug] [MainThread]: SQL status: OK in 2.935 seconds
+[0m16:19:23.784503 [debug] [MainThread]: On debug: Close
+[0m16:19:23.787519 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:19:23.796435 [info ] [MainThread]: [32mAll checks passed![0m
+[0m16:19:23.802220 [info ] [MainThread]: Your new dbt project "ecommerce_analytics" was created!
+Initialized new project in /media/thang/New Volume/Data Engineer Zoomcamp/DBT/ecommerce_analytics/ecommerce_analytics
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:19:23.810129 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 22.050573, "process_in_blocks": "8392", "process_kernel_time": 0.814737, "process_mem_max_rss": "159736", "process_out_blocks": "776", "process_user_time": 4.046}
+[0m16:19:23.814332 [debug] [MainThread]: Command `dbt init` succeeded at 16:19:23.813052 after 22.06 seconds
+[0m16:19:23.816247 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m16:19:23.818290 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb853ef6d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb8545757f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fb853f91bf0>]}
+[0m16:19:23.825156 [debug] [MainThread]: Flushing usage events
+[0m16:19:24.928321 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:20:20.529625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f346db11010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f346c8a3d90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f346c8a39d0>]}
+
+
+============================== 16:20:20.555763 | 21a56087-1de5-434a-a6a3-d26de783e97a ==============================
+[0m16:20:20.555763 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:20:20.556332 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'empty': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'printer_width': '80', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'no_print': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/home/thang/.dbt', 'write_json': 'True', 'introspect': 'True', 'debug': 'False', 'static_parser': 'True', 'target_path': 'None'}
+[0m16:20:20.763769 [info ] [MainThread]: dbt version: 1.12.0
+[0m16:20:20.765641 [info ] [MainThread]: python version: 3.13.11
+[0m16:20:20.767374 [info ] [MainThread]: python path: /media/thang/New Volume/Data Engineer Zoomcamp/DBT/.venv/bin/python
+[0m16:20:20.769022 [info ] [MainThread]: os info: Linux-5.15.0-187-generic-x86_64-with-glibc2.35
+[0m16:20:22.776071 [info ] [MainThread]: Using profiles dir at /home/thang/.dbt
+[0m16:20:22.776556 [info ] [MainThread]: Using profiles.yml file at /home/thang/.dbt/profiles.yml
+[0m16:20:22.776931 [info ] [MainThread]: Using dbt_project.yml file at /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+[0m16:20:22.777303 [info ] [MainThread]: Configuration:
+[0m16:20:22.777670 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m16:20:22.778039 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m16:20:22.778465 [info ] [MainThread]: Required dependencies:
+[0m16:20:22.778856 [debug] [MainThread]: Executing "git --help"
+[0m16:20:22.789466 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:20:22.810117 [debug] [MainThread]: STDERR: "b''"
+[0m16:20:22.811471 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:20:22.812812 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:20:22.815138 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m16:20:22.817364 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecommerce_analytics", target "dev" invalid: [{'memory_limit': '2GB'}, {'preserve_insertion_order': False}] is not valid under any of the given schemas
+
+
+[0m16:20:22.819464 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml> not found
+
+[0m16:20:22.821831 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 2.3644307, "process_in_blocks": "19488", "process_kernel_time": 0.878953, "process_mem_max_rss": "141140", "process_out_blocks": "8", "process_user_time": 3.515813}
+[0m16:20:22.823736 [debug] [MainThread]: Command `dbt debug` failed at 16:20:22.823360 after 2.37 seconds
+[0m16:20:22.825532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3468b00770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3468afc950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3468a8b130>]}
+[0m16:20:22.827456 [debug] [MainThread]: Flushing usage events
+[0m16:20:24.099063 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:35:08.680022 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8689fc9010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8688d1fd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8688d1f9d0>]}
+
+
+============================== 09:35:08.706741 | 4735c585-5abe-458d-b146-3859203468fa ==============================
+[0m09:35:08.706741 [info ] [MainThread]: Running with dbt=1.12.0
+[0m09:35:08.707553 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'debug': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'empty': 'None', 'profiles_dir': '/home/thang/.dbt', 'write_json': 'True', 'hints_enabled': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'cache_selected_only': 'False', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'log_format': 'default', 'introspect': 'True', 'version_check': 'True', 'target_path': 'None', 'partial_parse': 'True', 'maximum_seed_size_mib': '1'}
+[0m09:35:08.973001 [info ] [MainThread]: dbt version: 1.12.0
+[0m09:35:08.974783 [info ] [MainThread]: python version: 3.13.11
+[0m09:35:08.976352 [info ] [MainThread]: python path: /media/thang/New Volume/Data Engineer Zoomcamp/DBT/.venv/bin/python
+[0m09:35:08.977945 [info ] [MainThread]: os info: Linux-5.15.0-187-generic-x86_64-with-glibc2.35
+[0m09:35:09.263196 [info ] [MainThread]: Using profiles dir at /home/thang/.dbt
+[0m09:35:09.263834 [info ] [MainThread]: Using profiles.yml file at /home/thang/.dbt/profiles.yml
+[0m09:35:09.264220 [info ] [MainThread]: Using dbt_project.yml file at /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+[0m09:35:09.264989 [info ] [MainThread]: Configuration:
+[0m09:35:09.265694 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m09:35:09.266131 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:35:09.266507 [info ] [MainThread]: Required dependencies:
+[0m09:35:09.266969 [debug] [MainThread]: Executing "git --help"
+[0m09:35:09.268741 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:35:09.269307 [debug] [MainThread]: STDERR: "b''"
+[0m09:35:09.269787 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:35:09.270382 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:35:09.270859 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:35:09.271212 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ecommerce_analytics", target "dev" invalid: [{'memory_limit': '2GB'}, {'preserve_insertion_order': False}] is not valid under any of the given schemas
+
+
+[0m09:35:09.271559 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml> not found
+
+[0m09:35:09.272231 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.66577226, "process_in_blocks": "12192", "process_kernel_time": 0.913498, "process_mem_max_rss": "141176", "process_out_blocks": "0", "process_user_time": 3.450552}
+[0m09:35:09.272691 [debug] [MainThread]: Command `dbt debug` failed at 09:35:09.272602 after 0.67 seconds
+[0m09:35:09.273262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8684f74770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8684f70950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8684eff130>]}
+[0m09:35:09.273754 [debug] [MainThread]: Flushing usage events
+[0m09:35:10.328884 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:41:19.912819 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f32511010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f347e4f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f312a7c50>]}
+
+
+============================== 09:41:19.926616 | d1121fc9-5723-4f2b-b349-cb01576f2062 ==============================
+[0m09:41:19.926616 [info ] [MainThread]: Running with dbt=1.12.0
+[0m09:41:19.927235 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run', 'fail_fast': 'False', 'partial_parse': 'True', 'empty': 'False', 'printer_width': '80', 'hints_enabled': 'True', 'use_colors': 'True', 'log_path': 'logs', 'debug': 'False', 'warn_error': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'log_format': 'default', 'static_parser': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'introspect': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/home/thang/.dbt', 'target_path': 'None'}
+[0m09:41:19.927729 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:41:19.928366 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.12548561, "process_in_blocks": "11984", "process_kernel_time": 0.791933, "process_mem_max_rss": "110292", "process_out_blocks": "0", "process_user_time": 3.278524}
+[0m09:41:19.928816 [debug] [MainThread]: Command `dbt run` failed at 09:41:19.928723 after 0.13 seconds
+[0m09:41:19.929152 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f312aba80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f31286330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9f310f29c0>]}
+[0m09:41:19.929535 [debug] [MainThread]: Flushing usage events
+[0m09:41:21.008749 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:46:15.348684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4895939010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4897c0cf50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f4894513c50>]}
+
+
+============================== 09:46:15.352064 | 8388e28a-2651-4642-9cfd-2a462e1583bd ==============================
+[0m09:46:15.352064 [info ] [MainThread]: Running with dbt=1.12.0
+[0m09:46:15.362039 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'log_cache_events': 'False', 'log_path': 'logs', 'fail_fast': 'False', 'static_parser': 'True', 'introspect': 'True', 'warn_error': 'None', 'empty': 'False', 'debug': 'False', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'version_check': 'True', 'quiet': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'printer_width': '80', 'no_print': 'None', 'target_path': 'None', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'profiles_dir': '/home/thang/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default'}
+[0m09:46:15.363331 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:46:15.365019 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.082503505, "process_in_blocks": "0", "process_kernel_time": 0.150844, "process_mem_max_rss": "110376", "process_out_blocks": "0", "process_user_time": 1.20268}
+[0m09:46:15.365522 [debug] [MainThread]: Command `dbt run` failed at 09:46:15.365422 after 0.08 seconds
+[0m09:46:15.365887 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f489450fa80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f48946ea330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f48945529c0>]}
+[0m09:46:15.366277 [debug] [MainThread]: Flushing usage events
+[0m09:46:16.410628 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:46:58.547680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bcf1b1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bd1520f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bcdf93c50>]}
+
+
+============================== 09:46:58.550933 | 505bbb89-d2aa-402a-9f8a-c615672135c3 ==============================
+[0m09:46:58.550933 [info ] [MainThread]: Running with dbt=1.12.0
+[0m09:46:58.551461 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/thang/.dbt', 'log_cache_events': 'False', 'empty': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'quiet': 'False', 'hints_enabled': 'True', 'debug': 'False', 'cache_selected_only': 'False', 'invocation_command': 'dbt run', 'printer_width': '80', 'partial_parse': 'True', 'write_json': 'True', 'warn_error': 'None', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'log_path': 'logs', 'log_format': 'default', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'static_parser': 'True', 'fail_fast': 'False'}
+[0m09:46:58.551944 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:46:58.552577 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.07138242, "process_in_blocks": "0", "process_kernel_time": 0.18481, "process_mem_max_rss": "110340", "process_out_blocks": "0", "process_user_time": 1.162249}
+[0m09:46:58.553053 [debug] [MainThread]: Command `dbt run` failed at 09:46:58.552973 after 0.07 seconds
+[0m09:46:58.553383 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bcdf8fa80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bcdf6e330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f6bcddda9c0>]}
+[0m09:46:58.553731 [debug] [MainThread]: Flushing usage events
+[0m09:46:59.555412 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:34:48.064739 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46bfc81010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46c1f4cf50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46be86bc50>]}
+
+
+============================== 16:34:48.084889 | aebd7e0a-557c-4061-b86f-97ce06141b92 ==============================
+[0m16:34:48.084889 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:34:48.085477 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'log_format': 'default', 'warn_error': 'None', 'hints_enabled': 'True', 'empty': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'fail_fast': 'False', 'invocation_command': 'dbt run', 'debug': 'False', 'target_path': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'profiles_dir': '/home/thang/.dbt'}
+[0m16:34:48.086056 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:34:48.086686 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.12556265, "process_in_blocks": "19600", "process_kernel_time": 0.800409, "process_mem_max_rss": "110320", "process_out_blocks": "0", "process_user_time": 3.577341}
+[0m16:34:48.087169 [debug] [MainThread]: Command `dbt run` failed at 16:34:48.087076 after 0.13 seconds
+[0m16:34:48.087538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46be867a80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46be846330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f46be8aa9c0>]}
+[0m16:34:48.087927 [debug] [MainThread]: Flushing usage events
+[0m16:34:49.140109 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:10:30.286491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff398e35010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff39b0f4f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff397a27c50>]}
+
+
+============================== 11:10:30.303733 | dc26eec2-6f28-4d2d-bc79-fb2932d8fd62 ==============================
+[0m11:10:30.303733 [info ] [MainThread]: Running with dbt=1.12.0
+[0m11:10:30.304374 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': '/home/thang/.dbt', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'debug': 'False', 'warn_error': 'None', 'introspect': 'True', 'fail_fast': 'False', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'use_experimental_parser': 'False', 'target_path': 'None', 'quiet': 'False', 'printer_width': '80', 'log_format': 'default', 'log_path': 'logs', 'invocation_command': 'dbt test', 'no_print': 'None', 'maximum_seed_size_mib': '1'}
+[0m11:10:30.327003 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:10:30.327788 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.1482451, "process_in_blocks": "17800", "process_kernel_time": 0.940616, "process_mem_max_rss": "110232", "process_out_blocks": "0", "process_user_time": 3.63438}
+[0m11:10:30.328292 [debug] [MainThread]: Command `dbt test` failed at 11:10:30.328199 after 0.15 seconds
+[0m11:10:30.328647 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff397a1ba80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff3979f6330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ff397a629c0>]}
+[0m11:10:30.329051 [debug] [MainThread]: Flushing usage events
+[0m11:10:31.469533 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:02:11.265277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ae8379010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9aea640f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ae711bc50>]}
+
+
+============================== 09:02:11.281529 | 18e51b8f-b467-4f1f-9dc9-dcdf6634034f ==============================
+[0m09:02:11.281529 [info ] [MainThread]: Running with dbt=1.12.0
+[0m09:02:11.282303 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'warn_error': 'None', 'log_format': 'default', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'use_colors': 'True', 'quiet': 'False', 'partial_parse': 'True', 'write_json': 'True', 'target_path': 'None', 'printer_width': '80', 'static_parser': 'True', 'version_check': 'True', 'profiles_dir': '/home/thang/.dbt', 'invocation_command': 'dbt test', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'indirect_selection': 'eager', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'no_print': 'None'}
+[0m09:02:11.282913 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m09:02:11.283648 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.12613524, "process_in_blocks": "19608", "process_kernel_time": 0.894527, "process_mem_max_rss": "110164", "process_out_blocks": "0", "process_user_time": 3.288104}
+[0m09:02:11.284073 [debug] [MainThread]: Command `dbt test` failed at 09:02:11.283992 after 0.13 seconds
+[0m09:02:11.284446 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ae710fa80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ae70e6330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f9ae6f569c0>]}
+[0m09:02:11.304535 [debug] [MainThread]: Flushing usage events
+[0m09:02:12.496800 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:42:35.737067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0560ced010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f0562fe4f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f055f8dbc50>]}
+
+
+============================== 11:42:35.802173 | dfb1c6b9-c2e4-4d48-8d50-aa06792eaf6f ==============================
+[0m11:42:35.802173 [info ] [MainThread]: Running with dbt=1.12.0
+[0m11:42:35.804617 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'version_check': 'True', 'empty': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'log_format': 'default', 'printer_width': '80', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'log_path': 'logs', 'invocation_command': 'dbt run -s ./ecommerce_analytics/models/marts/reporting/orders_report.sql', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'target_path': 'None', 'no_print': 'None', 'static_parser': 'True', 'use_colors': 'True', 'introspect': 'True', 'profiles_dir': '/home/thang/.dbt', 'fail_fast': 'False'}
+[0m11:42:35.807165 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /media/thang/New Volume/Data Engineer Zoomcamp/DBT/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m11:42:35.810228 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.1817522, "process_in_blocks": "8776", "process_kernel_time": 0.957635, "process_mem_max_rss": "110528", "process_out_blocks": "0", "process_user_time": 3.428416}
+[0m11:42:35.812551 [debug] [MainThread]: Command `dbt run` failed at 11:42:35.812099 after 0.18 seconds
+[0m11:42:35.814393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f055facba80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f055faa6330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f055f9029c0>]}
+[0m11:42:35.816304 [debug] [MainThread]: Flushing usage events
+[0m11:42:37.255038 [debug] [MainThread]: An error was encountered while trying to flush usage events
