@@ -1,0 +1,8 @@
+
+target/
+dbt_packages/
+logs/
+.env
+
+# ignore all files with the .duckdb extension
+*.duckdb
