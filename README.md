@@ -55,6 +55,13 @@ The raw data is stored in CSV files under `data/`:
 
 dbt exposes these tables through the `raw_data` source in the `prod` schema.
 
+You can download the raw data from these sources:
+
+- [Maven Analytics](https://mavenanalytics.io/data-playground/toy-store-e-commerce-database)
+
+
+- [Kaggle](https://www.kaggle.com/datasets/sonalisingh1411/fuzzy-factory-e-commerce-and-marketing-database/data)
+
 ## Installation
 
 This project requires Python 3.13 or newer.
@@ -188,3 +195,8 @@ uv run dbt docs serve
 - dbt marts are configured as tables.
 - Dashboard reporting queries read models from the DuckDB `dev` schema.
 - Re-run dbt after changing SQL models or refreshing source data.
+
+## References
+
+- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
+- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
