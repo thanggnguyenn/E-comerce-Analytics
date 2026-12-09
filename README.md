@@ -1,4 +1,4 @@
-# Ecommerce Analytics
+# E-commerce Analytics
 
 An end-to-end ecommerce analytics project built with **dbt**, **DuckDB**, and **Streamlit**. Raw CSV data is loaded into DuckDB, transformed using dbt staging/intermediate/mart models, and visualized through an interactive Streamlit dashboard.
 
