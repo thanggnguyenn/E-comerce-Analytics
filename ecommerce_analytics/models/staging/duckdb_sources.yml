@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw_data
+    description: "The ecommerce_analytics source from Fuzzy Factory dataset"
+    schema: prod
+    tables:
+      - name: website_sessions
+      - name: orders
+      - name: order_items
+      - name: products
+      - name: website_pageviews
